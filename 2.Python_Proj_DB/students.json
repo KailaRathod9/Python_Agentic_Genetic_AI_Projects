@@ -1,0 +1,14 @@
+[
+    {
+        "student_id": 101,
+        "student_name": "Kaila",
+        "student_email": "kaila@gmail.com",
+        "student_course": "Java"
+    },
+    {
+        "student_id": 102,
+        "student_name": "Cherry",
+        "student_email": "cherry@gmail.com",
+        "student_course": "Python"
+    }
+]
