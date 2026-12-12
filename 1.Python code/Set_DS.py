@@ -1,0 +1,11 @@
+courses = {"Django", "Python", "Java","Python"}
+print(courses)
+print(hash("Django"))
+print(hash("Python"))
+print(hash("Java"))
+print(hash("Python"))
+courses.add("Gen AI")
+print(courses)
+courses.remove("Gen AI")
+print(courses)
+courses.remove("")
